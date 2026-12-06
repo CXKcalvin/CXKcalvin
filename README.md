@@ -214,7 +214,7 @@
 </picture>
 </p>
 
-### `05` Favorit Song
+### `05` Playlist Me
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=cxkcalvin&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <div align=center>
@@ -224,36 +224,30 @@
     </thead>
     <tr>
       <td>no</td>
-      <td>Song</td>
+      <td>playist</td>
     </tr>
     <tr>
       <td>1</td>
       <td>
-        <a href="https://open.spotify.com/intl-id/track/1XGmzt0PVuFgQYYnV2It7A?si=9f7cbfc5e1fc46b0">Paypone</a>
+        <a href="https://music.youtube.com/playlist?list=PLeaQldNYP0Rs&si=VKrwonzMxlq8i80g&drli=1">Lagu santai full inggris</a>
       </td>
     </tr>
     <tr>
       <td>2</td>
       <td>
-        <a href="https://open.spotify.com/intl-id/track/2rkUhGw5iWbBY1PE5AnCl8?si=a5dec28d9fdd421f">Self aware</a>
+        <a href="https://music.youtube.com/playlist?list=PLS-1IOi8rQNg&si=6Uedz0wAJ_vjA7ud&drli=1">Lagu cocok untuk santai</a>
       </td>
     </tr>
     <tr>
       <td>3</td>
       <td>
-        <a href="https://open.spotify.com/intl-id/track/1UNEuG9DYOWiikf00ayr52?si=84d086d9487d480d">love me not</a>
+        <a href="https://music.youtube.com/playlist?list=PLVp4UzkDhrU8&si=COYwAJgiQ1RPoh3s&drli=1">lagu full speed up / slowed & remix</a>
       </td>
     </tr>
     <tr>
       <td>4</td>
       <td>
-        <a href="https://open.spotify.com/intl-id/track/6TTnWaXzirXgyfhdM4sl0Y?si=0693b7c0ebd24b20">Menghapus jejakmu</a>
-      </td>
-    </tr>
-    <tr>
-      <td>5</td>
-      <td>
-        <a href="https://open.spotify.com/intl-id/track/4sJmv194lQKWjytpaxH1Vj?si=a21c07f90ff64d70">separuh aku</a>
+        <a href="https://music.youtube.com/playlist?list=PLEgtXveRaBTY&si=5aa5NZTd4algmCxZ&drli=1">Lagu mandarin</a>
       </td>
     </tr>
   </table>
